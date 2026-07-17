@@ -1,0 +1,177 @@
+{
+    "gws": {
+        "name": "Google Web Server",
+        "developer": "Google",
+        "category": "Proprietary Web Server",
+        "analysis": "Google's proprietary web server infrastructure.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "apache": {
+        "name": "Apache HTTP Server",
+        "developer": "Apache Software Foundation",
+        "category": "Open-source Web Server",
+        "analysis": "One of the world's most widely used web servers.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "nginx": {
+        "name": "Nginx",
+        "developer": "F5 / Nginx Inc.",
+        "category": "Open-source Web Server",
+        "analysis": "High-performance web server and reverse proxy.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "microsoft-iis": {
+        "name": "Microsoft IIS",
+        "developer": "Microsoft",
+        "category": "Web Server",
+        "analysis": "Microsoft Internet Information Services.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "litespeed": {
+        "name": "LiteSpeed",
+        "developer": "LiteSpeed Technologies",
+        "category": "Commercial Web Server",
+        "analysis": "Performance-focused commercial web server.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "openresty": {
+        "name": "OpenResty",
+        "developer": "OpenResty Inc.",
+        "category": "Web Platform",
+        "analysis": "Nginx-based platform with embedded Lua scripting.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "cloudflare": {
+        "name": "Cloudflare",
+        "developer": "Cloudflare",
+        "category": "CDN / Reverse Proxy",
+        "analysis": "Traffic passes through Cloudflare's edge network.",
+        "disclosure": "Original backend server may be hidden."
+    },
+
+    "akamai": {
+        "name": "Akamai",
+        "developer": "Akamai Technologies",
+        "category": "CDN",
+        "analysis": "Content Delivery Network and edge security platform.",
+        "disclosure": "Backend server may be hidden."
+    },
+
+    "fastly": {
+        "name": "Fastly",
+        "developer": "Fastly",
+        "category": "CDN",
+        "analysis": "Edge cloud and content delivery platform.",
+        "disclosure": "Backend server may be hidden."
+    },
+
+    "envoy": {
+        "name": "Envoy Proxy",
+        "developer": "CNCF",
+        "category": "Proxy",
+        "analysis": "Modern service proxy for cloud-native applications.",
+        "disclosure": "Proxy software disclosed."
+    },
+
+    "haproxy": {
+        "name": "HAProxy",
+        "developer": "HAProxy Technologies",
+        "category": "Load Balancer",
+        "analysis": "High-performance load balancer and reverse proxy.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "caddy": {
+        "name": "Caddy",
+        "developer": "Caddy",
+        "category": "Web Server",
+        "analysis": "Modern HTTPS-first web server.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "lighttpd": {
+        "name": "Lighttpd",
+        "developer": "Lighttpd Project",
+        "category": "Web Server",
+        "analysis": "Lightweight high-performance web server.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "jetty": {
+        "name": "Jetty",
+        "developer": "Eclipse Foundation",
+        "category": "Java Web Server",
+        "analysis": "Java servlet container and web server.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "apache-coyote": {
+        "name": "Apache Tomcat",
+        "developer": "Apache Software Foundation",
+        "category": "Java Application Server",
+        "analysis": "Apache Tomcat servlet container.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "gunicorn": {
+        "name": "Gunicorn",
+        "developer": "Gunicorn Project",
+        "category": "Python WSGI Server",
+        "analysis": "Python WSGI HTTP server.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "uwsgi": {
+        "name": "uWSGI",
+        "developer": "uWSGI Project",
+        "category": "Python Application Server",
+        "analysis": "Application server for Python and other languages.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "kestrel": {
+        "name": "Kestrel",
+        "developer": "Microsoft",
+        "category": ".NET Web Server",
+        "analysis": "Cross-platform web server for ASP.NET Core.",
+        "disclosure": "Server software disclosed."
+    },
+
+    "github.com": {
+        "name": "GitHub Custom Identifier",
+        "developer": "GitHub",
+        "category": "Custom Infrastructure",
+        "analysis": "GitHub intentionally exposes a custom server identifier instead of revealing backend software.",
+        "disclosure": "Original server software not disclosed."
+    },
+
+    "netlify": {
+        "name": "Netlify",
+        "developer": "Netlify",
+        "category": "Hosting Platform",
+        "analysis": "Cloud hosting platform for static sites.",
+        "disclosure": "Underlying infrastructure abstracted."
+    },
+
+    "vercel": {
+        "name": "Vercel",
+        "developer": "Vercel",
+        "category": "Hosting Platform",
+        "analysis": "Cloud platform for frontend applications.",
+        "disclosure": "Underlying infrastructure abstracted."
+    },
+
+    "bunnycdn": {
+        "name": "BunnyCDN",
+        "developer": "Bunny.net",
+        "category": "CDN",
+        "analysis": "Global content delivery network.",
+        "disclosure": "Backend server may be hidden."
+    }
+}

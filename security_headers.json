@@ -1,0 +1,43 @@
+{
+    "Strict-Transport-Security": {
+        "short_name": "HSTS",
+        "risk": "High",
+        "purpose": "Forces browsers to always use HTTPS.",
+        "score": 15
+    },
+
+    "Content-Security-Policy": {
+        "short_name": "CSP",
+        "risk": "High",
+        "purpose": "Helps prevent Cross-Site Scripting (XSS) attacks.",
+        "score": 20
+    },
+
+    "X-Frame-Options": {
+        "short_name": "X-Frame",
+        "risk": "Medium",
+        "purpose": "Protects against Clickjacking attacks.",
+        "score": 10
+    },
+
+    "X-Content-Type-Options": {
+        "short_name": "X-Content-Type",
+        "risk": "Medium",
+        "purpose": "Prevents MIME type sniffing.",
+        "score": 10
+    },
+
+    "Referrer-Policy": {
+        "short_name": "Referrer",
+        "risk": "Low",
+        "purpose": "Controls referrer information shared with other websites.",
+        "score": 10
+    },
+
+    "Permissions-Policy": {
+        "short_name": "Permissions",
+        "risk": "Low",
+        "purpose": "Restricts browser features like camera, microphone and geolocation.",
+        "score": 15
+    }
+}
