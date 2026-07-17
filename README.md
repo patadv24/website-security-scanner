@@ -28,9 +28,7 @@ This project was built as part of my cybersecurity and Python learning journey w
 ## 📸 Sample Output
 
 
-```text
-assets/sample_output.png
-```
+![Sample Output](assets/sample_output.png)
 
 ---
 
